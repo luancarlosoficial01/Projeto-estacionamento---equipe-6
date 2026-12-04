@@ -1,3 +1,8 @@
-qrcode[pil]
-Pillow
-Django
+asgiref==3.13.0
+colorama==0.4.6
+Django==6.1.3
+djangorestframework==3.18.3
+pillow==13.0.0
+qrcode==8.2
+sqlparse==0.6.1
+tzdata==2026.6
