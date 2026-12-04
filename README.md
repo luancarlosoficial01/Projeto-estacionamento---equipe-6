@@ -5,11 +5,8 @@
 
 **Integrantes:**
 * wenderson arthur dutra oliveira
-
 * luan carlos marques cutrim
-
 * john deyvid oliveira siqueira
-
 * victor alves ribeiro
 
 ---
@@ -22,12 +19,12 @@ Estacionamentos rotativos precisam registrar com precisão o fluxo de entrada e 
 
 ## Tecnologias usadas no projeto
 
-· Python 3: linguagem de programação.
-· Django: framework para desenvolvimento web.
-· Django REST Framework: criação da API REST.
-· SQLite: banco de dados utilizado no desenvolvimento.
-· Git e GitHub: controle de versão e colaboração.
-· Postman / Insomnia / Thunder Client: testes dos endpoints.
+* Python 3: linguagem de programação.
+* Django: framework para desenvolvimento web.
+* Django REST Framework: criação da API REST.
+* SQLite: banco de dados utilizado no desenvolvimento.
+* Git e GitHub: controle de versão e colaboração.
+* Postman / Insomnia / Thunder Client: testes dos endpoints.
 
 ---
 
