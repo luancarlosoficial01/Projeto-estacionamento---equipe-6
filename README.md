@@ -233,3 +233,10 @@ Sem corpo (Body vazio).
 
 **Resposta (`204 No Content`):**  
 Sem conteúdo retornado no corpo da resposta.
+)
+---
+
+## Evidências de Testes
+
+Capturas de tela dos testes realizados nos endpoints (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`)
+👉 **[prints dos testes](./prints/)**
