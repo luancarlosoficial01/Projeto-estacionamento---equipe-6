@@ -50,3 +50,16 @@ class VeiculoViewSet(viewsets.ModelViewSet):
 
         serializer = self.get_serializer(veiculo)
         return Response(serializer.data, status=status.HTTP_200_OK)
+
+
+@api_view(['GET'])
+def resumo_estacionamento(request):
+    no_patio = Veiculo.objects.filter(hora_saida__isnull=True).count()
+    finalizados = Veiculo.objects.filter(hora_saida__isnull=False)
+    total_faturado = sum((v.valor_pago or Decimal('0.00')) for v in finalizados)
+
+    return Response({
+        "veiculos_no_patio": no_patio,
+        "atendimentos_finalizados": finalizados.count(),
+        "total_faturado": f"{total_faturado:.2f}"
+    }, status=status.HTTP_200_OK)
