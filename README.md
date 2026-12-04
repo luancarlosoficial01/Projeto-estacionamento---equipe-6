@@ -58,7 +58,13 @@ Siga os passos abaixo no terminal para executar a aplicação localmente:
    python manage.py migrate
    ```
 
-5. **Inicie o servidor de desenvolvimento:**
+5. **Comandos necessários (nessa ordem):**
+   ```bash
+   python manage.py makemigrations veículos
+	python manage.py migrate
+   ```
+
+6. **Inicie o servidor de desenvolvimento:**
    ```bash
    python manage.py runserver
    ```
