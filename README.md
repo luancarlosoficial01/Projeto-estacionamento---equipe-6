@@ -37,6 +37,8 @@ Siga os passos abaixo no terminal para executar a aplicação localmente:
    # No Windows (PowerShell/CMD/Vscode):
    venv\Scripts\activate
 
+   # No Linux/Mac:
+   source venv/bin/activate
 
 3. **Instale as dependências:**
    ```bash
