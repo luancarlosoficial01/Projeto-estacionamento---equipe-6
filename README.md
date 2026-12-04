@@ -233,7 +233,7 @@ Sem corpo (Body vazio).
 
 **Resposta (`204 No Content`):**  
 Sem conteúdo retornado no corpo da resposta.
-)
+
 ---
 
 ## Evidências de Testes
