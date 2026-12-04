@@ -34,8 +34,8 @@ Siga os passos abaixo no terminal para executar a aplicação localmente:
 
 1. **Clone o repositório e acesse a pasta do projeto:**
    ```bash
-   git clone <URL_DO_REPOSITORIO>
-   cd <NOME_DA_PASTA_DO_PROJETO>
+   git clone <https://github.com/luancarlosoficial01/projeto_estacionamento_equipe_6/tree/main>
+   cd <projeto_estacionamento_equipe_6-main>
    ```
 
 2. **Crie e ative o ambiente virtual (`venv`):**
